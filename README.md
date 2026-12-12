@@ -24,8 +24,7 @@ Pkg.build("PyCall")
 
 ## Dataset
 
-Use an existing local copy of [DDCL_dataset on Hugging Face](https://huggingface.co/datasets/smartFRACs/DDCL_dataset), or download just the subset you need. The full dataset is approximately 190 GB.
-
+Use an existing local copy of [DDCL_dataset on Hugging Face](https://huggingface.co/datasets/smartFRACs/DDCL_dataset), or download just the subset you need. 
 ```python
 from huggingface_hub import snapshot_download
 
@@ -36,8 +35,6 @@ snapshot_download(
     local_dir="smartFRACs",
 )
 ```
-
-Use `test/pysimfrac/**` for pySimFrac evaluation, or `train/**` for training.
 
 ## Training
 
